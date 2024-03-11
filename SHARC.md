@@ -10,7 +10,10 @@ This page describes the very basics of using [SHARC](https://github.com/sharc-md
 7. Add `source ~/sharc/bin/sharcvars.sh` to .bash_profile
 
 ## Tutorial
-This tutorial was provided to me by [Yuchen Wang](https://github.com/ywang312)
+This tutorial was provided to me by [Yuchen Wang](https://github.com/ywang312).
+
+The files are located at .../scr16_dyarkon1/public/traj-sharc-tutorial
+
 > This is a short tutorial to run sharc trajectory with different initial conditions
 
 > There are three directories, trajdata for storing trajectory results,
