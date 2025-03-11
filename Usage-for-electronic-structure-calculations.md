@@ -47,6 +47,7 @@
 ## Change settings
 1. Make a copy of the directory. This is important, as the MOCOEF directory of each geometry will become ruined when runcol.py is run.
 2. Colinp at one of the geometries (default is 3.40)
-3. If necessary, change SD in runcol.py to the geometry in which step 1 was performed
-4. Adjust {name}s in runcol.py
-5. Run runcol.py
+3. If necessary, change cisrtin 60 K --> 200 K at that geometry
+4. If necessary, change SD in runcol.py to the geometry in which step 1 was performed
+5. Adjust {name}s in runcol.py
+6. Run runcol.py
