@@ -2,7 +2,7 @@
 This is a group of codes that I have used in my research on the tetrazolyl neutral radical.
 
 ## Exclusives
-These tools are only in this repository and have not been generalized to all molecules
+These tools are only in this directory and have not been generalized to all molecules
 
 ### surfcurve.py
 Given two points, this generates geom.all with linear synchronous transit points and calculates a curve plot using dat.x.
@@ -41,7 +41,6 @@ C2v-symmetrized internal coordinate scheme.
 Only the first 5 coordinates are nonzero in C2v symmetry.
 
 # MethanethiolStretcher
-Detailed information is not provided because this code is only intended for personal use.
 This code is similar to IterativeStretcher, but is used to study methanethiol (CH3SH) instead of methyl radical (CH3).
 This code is no longer receiving updates for the time being because the molecule is not conducive to the type of calculations that are desired.
 
@@ -52,7 +51,6 @@ The default key inputs are for an active space of 6 DOCC + 7 RAS + 0 CAS + 3 AUX
 The default key inputs for MRCI are for an active space of 6 CORE + 7 ACT + 3 AUX (orbitals).
 
 # IterativeStretcher
-Detailed information is not provided because this code is only intended for personal use.
 This code replaces StretchExtractor.
 This code is no longer receiving updates for the time being because the author is shifting their focus to a different molecule due to feasibility issues caused by the large number of required states.
 The default key inputs are for an active space of 1 DOCC (CORE for MRCI) + 10 CAS (orbitals).
@@ -62,7 +60,6 @@ It can run an initial point with SCF and MCSCF, and then run adjacent points usi
 It can also run SCF at each geometry before MCSCF.
 
 # PlaneDistorter
-Detailed information is not provided because this code is only intended for personal use.
 This code is similar to IterativeStretcher, but involves a different set of geometries.
 This code will soon be modified to an upgraded supercomputer system.
 This code is no longer receiving updates for the time being because the author is shifting their focus to a different molecule.
@@ -72,7 +69,6 @@ This respository is used to run calculations of methyl radical (CH3) geometries 
 It runs an initial point with SCF and MCSCF, and then runs adjacent points using the orbitals of the previous point as a starting point.
 
 # ThiiraneStretcher
-Detailed information is not provided because this code is only intended for personal use.
 This code is similar to PhosphineStretcher, but is used to study thiirane, also known as ethylene sulfide, instead of phosphine (PH3).
 
 This respository is used to run calculations of thiirane geometries where the S-CC distance is altered from equilibrium.
@@ -81,7 +77,6 @@ It can also run SCF at each geometry before MCSCF.
 The default key inputs are for an active space of 12 DOCC + 6 CAS (orbitals).
 
 # PhosphineStretcher
-Detailed information is not provided because this code is only intended for personal use.
 This code is similar to MethanethiolStretcher, but is used to study phosphine (PH3) instead of methanethiol (CH3SH).
 This code is not receiving updates for the time being due to difficulties in calculation caused by interference between Rydberg and d orbitals mixing with antibonding orbitals.
 
@@ -93,7 +88,6 @@ The default key inputs for MRCI are for an active space of 5 CORE + 9 ACT (orbit
 The optimal basis set was being explored and was thought to possibly be a variation of cc-pVTZ for P and cc-pVDZ for H.
 
 # MethylamineStretcher
-Detailed information is not provided because this code is only intended for personal use.
 This code is similar to MethanethiolStretcher, but is used to study methylamine (CH3NH2) instead of methanethiol (CH3SH).
 This code is used only to run tests, and not to generate new data for publication.
 
@@ -103,7 +97,6 @@ It can also run SCF at each geometry before MCSCF.
 Note that files ending in 2 generate geometries in the same fashion as MethanethiolStretcher.
 
 # ContractedMethyl
-Detailed information is not provided because this code is only intended for personal use.
 This code is no longer receiving updates for the time being because the author is shifting their focus to a different molecule.
 
 This respository is used to run calculations on Molpro of methyl radical (CH3) geometries where a C-H bond is altered from equilibrium.
@@ -120,7 +113,6 @@ It runs points simultaneously with SCF, MCSCF, and internally contracted MRCI.
 6. View surfaces using Jupyter notebook
 
 # ContractedMethanethiol
-Detailed information is not provided because this code is only intended for personal use.
 This code is similar to ContractedMethyl, but is used to study methanethiol (CH3SH) instead of methyl radical (CH3).
 
 This respository is used to run calculations on Molpro of methanethiol geometries where either the C-S or the S-H bond is altered from equilibrium.
