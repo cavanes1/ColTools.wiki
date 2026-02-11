@@ -1,9 +1,11 @@
 To start, one needs to load the necessary modules.
 ```
+[From Yicheng, consider changes necessary for other HPC]
 module unload py-numpy
 module load intel/2022.2-dpcpp
 module load python
 module load cmake
+[mpi and mkl should also be loaded]
 ```
 
 Now OpenMolcas is installed. It requires python3 and MKL. A special version of OpenMolcas is required: [Columbus / OpenMolcas for Columbus 7 · GitLab](https://gitlab.com/columbus-program-system/OpenMolcas)
@@ -14,6 +16,7 @@ cd OpenMolcas
 mkdir build
 cd build
 cmake -D LINALG=MKL ../
+[sometimes gfortran will be used to cmake. consider CMAKE_Fortran_COMPILER=mpiifort]
 make
 ```
 
@@ -71,7 +74,7 @@ DALTON /home/cavanes1/C72tOM/columbus-v7.2/Columbus/source/dalton
 COLUMBUSVERSION 7.2
 INSTALLOPTION NOGA_INSTALL
 ```
-
+[The MPI terms paths will also be changed. In the current COLUMBUS, this file will not include information of MPI paths. ]
 Then copy all the files in the GlobalArrays lib director to the Columbus directory
 
 `cp [global arrays install directory]/lib/* [Columbus directory]/Columbus/`
