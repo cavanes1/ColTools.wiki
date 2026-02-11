@@ -1,6 +1,7 @@
 To start, one needs to load the necessary modules.
 ```
 [From Yicheng, consider changes necessary for other HPC]
+[Note that there are binary versions of COLUMBUS, which is faster to use after unzipping. However there could be problems with codes when using compiled version if the system (glibc) is too old. ]
 module unload py-numpy
 module load intel/2022.2-dpcpp
 module load python
