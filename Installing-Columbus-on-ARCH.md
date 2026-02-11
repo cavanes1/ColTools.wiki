@@ -48,7 +48,7 @@ wget https://gitlab.com/columbus-program-system/columbus/-/archive/v7.2/columbus
 tar -xzvf columbus-v7.2.tar.gz
 ```
 
-After extracting, edit the install.config file (example: /home/cavanes1/C72/columbus-v7.2/install.config). `MOLCAS`, `COLUMBUS`, and `DALTON` lines need to be edited. [The MPI terms paths will also be changed. In the current COLUMBUS, this file will not include information of MPI paths. ]
+After extracting, edit the install.config file (example: /home/cavanes1/C72/columbus-v7.2/install.config). `MOLCAS`, `COLUMBUS`, and `DALTON` lines need to be edited. [The MPI terms paths should also be changed. In the current COLUMBUS, the install.config file does not include information on MPI paths. ]
 ```
 GREP /bin/grep
 GMAKE gmake
