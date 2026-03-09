@@ -20,7 +20,7 @@ cmake -D LINALG=MKL ../
 [sometimes gfortran will be used to cmake. consider CMAKE_Fortran_COMPILER=mpiifort]
 make
 ```
-
+( If you do not have executable file pymolcas in build after make, you need to find a way to restart the whole process.)
 Now, one needs to load the (different than before) modules necessary to compile COLUMBUS. Open a new tab in MobaXterm before proceeding.
 
 ```
